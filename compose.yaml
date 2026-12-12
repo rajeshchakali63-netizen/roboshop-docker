@@ -91,8 +91,8 @@ services:
     - shipping
     - payment
 
-  # docker network create roboshop
-  networks:
-    default:
-      driver: bridge
-      name: roboshop
+# docker network create roboshop
+networks:
+  default:
+    driver: bridge
+    name: roboshop
