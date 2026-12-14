@@ -1,7 +1,7 @@
 FROM python:3.14-alpine AS builder
 WORKDIR /app
 # COPY *.py .
-COPY requirements.txt
+COPY requirements.txt .
 RUN pip install --prefix=/install -r requirements.txt
 
 FROM python:3.14-alpine
